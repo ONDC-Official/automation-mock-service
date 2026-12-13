@@ -77,6 +77,7 @@ export type SessionData = {
   on_issue_actions: any
   issue_actions: any;
   instructions: any
+  cod_collection?: any;
 };
 
 export type BecknContext = {

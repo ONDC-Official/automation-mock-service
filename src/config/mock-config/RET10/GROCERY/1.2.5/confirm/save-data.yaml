@@ -6,3 +6,4 @@ save-data:
   order_created_at: $.message.order.created_at
   bap_terms: $.message.order.tags[?(@.code == 'bap_terms')]
   fulfillments: $.message.order.fulfillments[*]
+  cod_collection: $.message.order.tags[?(@.code == 'cod_collection')]

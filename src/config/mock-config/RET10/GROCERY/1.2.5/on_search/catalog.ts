@@ -303,6 +303,27 @@ export const RET10GROCERY125Catalog = JSON.parse(
 					],
 					tags: [
 						{
+							code: "cod_policy",
+							list: [
+								{
+									code: "min_order_value",
+									value: "100.00",
+								},
+								{
+									code: "max_order_value",
+									value: "5000.00",
+								},
+								{
+									code: "flat_fee",
+									value: "40.00",
+								},
+								{
+									code: "fee_percent",
+									value: "2.50",
+								},
+							],
+						},
+						{
 							code: "timing",
 							list: [
 								{

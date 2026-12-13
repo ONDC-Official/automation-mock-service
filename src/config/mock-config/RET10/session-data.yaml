@@ -12,6 +12,7 @@ session_data:
   quote: null
   order_id: null
   payment: null
+  cod_collection: null
   order_state: null
   order_created_at: null
   on_select_fulfillments: []

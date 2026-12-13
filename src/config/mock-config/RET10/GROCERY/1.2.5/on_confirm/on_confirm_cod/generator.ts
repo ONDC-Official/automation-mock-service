@@ -2,6 +2,11 @@ import { SessionData } from "../../../../session-types";
 import { getUpdatedBilling } from "../../api-objects/billing";
 import { createFulfillments } from "../../api-objects/fulfillments";
 import { TagsType } from "../../api-objects/tags";
+import {
+	codCollectionTag,
+	getCodCollectionAmount,
+	upsertTag,
+} from "../../api-objects/cod";
 
 export async function on_confirm_cod_generator(
 	existingPayload: any,
@@ -35,5 +40,10 @@ export async function on_confirm_cod_generator(
                 : i
         );
 	}
+	// Echo the BNP's cod_collection amount from /confirm.
+	existingPayload.message.order.tags = upsertTag(
+		existingTags,
+		codCollectionTag(getCodCollectionAmount(sessionData))
+	);
 	return existingPayload;
 }
