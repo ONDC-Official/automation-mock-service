@@ -90,6 +90,7 @@ import { on_init_cod_generator } from "./on_init/on_init_cod/generator";
 import { confirm_cod_generator } from "./confirm/confirm_cod/generator";
 import { on_confirm_cod_generator } from "./on_confirm/on_confirm_cod/generator";
 import { on_status_order_delivered_cod_generator } from "./on_status/on_status_order_delivered_cod/generator";
+import { on_select_cod_generator } from "./on_select/on_select_cod/generator";
 import { on_select_buyer_delivery_generator } from "./on_select/on_select_buyer_delivery/generator";
 import { init_buyer_delivery_generator } from "./init/init_buyer_delivery/generator";
 import { on_init_buyer_delivery_generator } from "./on_init/on_init_buyer_delivery/generator";
@@ -404,6 +405,8 @@ export async function Generator(
 				existingPayload,
 				sessionData
 			);
+		case "on_select_cod":
+			return on_select_cod_generator(existingPayload, sessionData);
 		case "on_select_buyer_delivery":
 			return on_select_buyer_delivery_generator(existingPayload, sessionData);
 		case "init_buyer_delivery":

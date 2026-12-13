@@ -692,14 +692,14 @@ flows:
       - key: select
         type: select
         unsolicited: false
-        pair: on_select
+        pair: on_select_cod
         owner: BAP
         expect: true
         description: BAP select the item
         input:
           - name: grocery_select
             type: ret10_grocery_select
-      - key: on_select
+      - key: on_select_cod
         type: on_select
         unsolicited: false
         pair: null

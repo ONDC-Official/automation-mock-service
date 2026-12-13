@@ -46,3 +46,4 @@ order:
       - id: "69b685813a63a8114c7c40e4b17dd08c"
   payment:
     type: "ON-FULFILLMENT"
+    collected_by: BPP
